@@ -1,0 +1,33 @@
+Educational and Research Use License
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation (the "Software"), to use, study,
+and modify the Software for the following purposes only:
+
+  1. Academic and educational study of offensive security techniques
+  2. Defensive security research and detection engineering
+  3. Authorized penetration testing with explicit written consent
+  4. Development of detection signatures, YARA rules, and defensive tooling
+
+The following uses are expressly prohibited:
+
+  1. Deployment against any system without explicit written authorization
+     from the system owner
+  2. Use in the commission of any crime
+  3. Sale or distribution as a commercial offensive tool
+  4. Integration into malware, spyware, or surveillance products
+  5. Use against any person or organization without their informed consent
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+This Software was developed as independent security research and disclosed
+to Google via the Vulnerability Reward Program (VRP). Google classified the
+findings as "Working As Intended." This public release follows the standard
+responsible disclosure timeline.
+
+By using this Software, you acknowledge that you have read and agree to
+abide by these terms.

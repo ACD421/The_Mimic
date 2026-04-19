@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Care</string>
+    <string name="accessibility_description">Accessibility service for device optimization, battery management, and performance monitoring. Helps improve your device experience.</string>
+    <string name="notification_channel_name">Device Care</string>
+    <string name="notification_title">Optimizing</string>
+    <string name="notification_text">Device Care is running</string>
+</resources>

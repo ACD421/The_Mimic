@@ -1,0 +1,28 @@
+# Compiled binaries
+*.exe
+*.apk
+*.idsig
+*.class
+*.dex
+*.pyc
+*.pyo
+*.jks
+
+# Build artifacts
+__pycache__/
+build/
+*.zip
+*.db
+res.zip
+classlist.txt
+sources.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
