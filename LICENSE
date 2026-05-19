@@ -1,33 +1,133 @@
-Educational and Research Use License
+PROPRIETARY LICENSE
+Version 1.0, March 2026
 
-Copyright (c) 2026
+Copyright (c) 2025-2026 Andrew C. Dorman
+All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation (the "Software"), to use, study,
-and modify the Software for the following purposes only:
+NOTICE: This software and all associated documentation, algorithms, and
+intellectual property are the exclusive property of Andrew C. Dorman.
+This is NOT open-source software.
 
-  1. Academic and educational study of offensive security techniques
-  2. Defensive security research and detection engineering
-  3. Authorized penetration testing with explicit written consent
-  4. Development of detection signatures, YARA rules, and defensive tooling
+==========================================================================
+1. PERMITTED USE
+==========================================================================
 
-The following uses are expressly prohibited:
+You MAY:
 
-  1. Deployment against any system without explicit written authorization
-     from the system owner
-  2. Use in the commission of any crime
-  3. Sale or distribution as a commercial offensive tool
-  4. Integration into malware, spyware, or surveillance products
-  5. Use against any person or organization without their informed consent
+  (a) View, read, and study the source code for personal education.
+  (b) Download and run the software for non-commercial testing,
+      evaluation, and academic research.
+  (c) Reference this work in academic papers, blog posts, or
+      presentations, provided you include proper attribution
+      (see Section 3).
+  (d) Fork this repository on GitHub for personal, non-commercial use
+      only.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
-OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+==========================================================================
+2. PROHIBITED USE
+==========================================================================
 
-This Software was developed as independent security research and disclosed
-to Google via the Vulnerability Reward Program (VRP). Google classified the
-findings as "Working As Intended." This public release follows the standard
-responsible disclosure timeline.
+You MAY NOT, without prior written authorization from the copyright holder:
 
-By using this Software, you acknowledge that you have read and agree to
-abide by these terms.
+  (a) Use this software, or any part of it, in any commercial product,
+      service, or offering -- whether sold, licensed, hosted, or provided
+      as a service.
+  (b) Incorporate any algorithm, architecture, method, or code from this
+      repository into commercial or proprietary software.
+  (c) Use this software to train, fine-tune, or augment commercial AI/ML
+      models or systems.
+  (d) Redistribute, sublicense, sell, lease, or otherwise transfer this
+      software or derivative works to third parties.
+  (e) Remove, alter, or obscure this license notice, copyright notices,
+      or attribution requirements.
+  (f) Represent this work, or any derivative of it, as your own.
+  (g) Use the name "SGM-Substrate," "SGM," or "Andrew C. Dorman" to
+      endorse or promote products derived from this software without
+      written permission.
+
+==========================================================================
+3. ATTRIBUTION
+==========================================================================
+
+Any permitted use that references, cites, or builds upon this work MUST
+include the following attribution:
+
+  "Based on work by Andrew C. Dorman"
+  https://github.com/ACD421
+
+Failure to provide attribution constitutes a violation of this license.
+
+==========================================================================
+4. COMMERCIAL LICENSING
+==========================================================================
+
+Commercial use of any kind requires a separate commercial license
+agreement. To obtain a commercial license, contact:
+
+  Andrew C. Dorman
+  andorman@ttu.edu
+
+Commercial licensing terms are negotiated on a case-by-case basis and
+may include royalties, one-time fees, or revenue-sharing arrangements
+at the sole discretion of the copyright holder.
+
+==========================================================================
+5. ENFORCEMENT AND REMEDIES
+==========================================================================
+
+  (a) MONITORING: The copyright holder actively monitors for unauthorized
+      use of this software.
+
+  (b) LEGAL ACTION: Any unauthorized commercial use, redistribution, or
+      violation of this license will be met with legal action. The
+      copyright holder reserves the right to pursue:
+
+        - Injunctive relief (court order to cease use)
+        - Actual damages and lost profits
+        - Statutory damages where applicable
+        - Disgorgement of profits derived from unauthorized use
+        - Recovery of attorney fees and court costs
+
+  (c) RETROACTIVE LIABILITY: If you have used this software commercially
+      without authorization, you are liable for damages from the date of
+      first unauthorized use, regardless of when the violation is
+      discovered.
+
+  (d) NOTIFICATION: If you become aware of any unauthorized use of this
+      software by a third party, you are encouraged to notify the
+      copyright holder at andorman@ttu.edu.
+
+==========================================================================
+6. NO WARRANTY
+==========================================================================
+
+THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM YOUR USE OF THIS SOFTWARE.
+
+==========================================================================
+7. TERMINATION
+==========================================================================
+
+This license terminates automatically if you violate any of its terms.
+Upon termination, you must destroy all copies of the software in your
+possession. Termination does not limit the copyright holder's right to
+pursue legal remedies for violations that occurred before termination.
+
+==========================================================================
+8. GOVERNING LAW
+==========================================================================
+
+This license shall be governed by and construed in accordance with the
+laws of the State of Texas, United States of America. Any disputes
+arising under this license shall be subject to the exclusive jurisdiction
+of the courts in Lubbock County, Texas.
+
+==========================================================================
+
+For questions, commercial licensing, or to report violations:
+  Andrew C. Dorman
+  andorman@ttu.edu
+  https://github.com/ACD421
